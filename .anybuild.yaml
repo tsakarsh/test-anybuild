@@ -1,0 +1,16 @@
+# anybuild repo config — drives how your app boots inside the sandbox.
+# Hover any key for docs; Ctrl+Space for completions.
+
+version: 1
+
+primary: app
+
+expose:
+  app:
+    port: 3000
+
+commands:
+  setup: pnpm install
+  run: pnpm dev
+  test: pnpm test
+  lint: pnpm lint
