@@ -9,7 +9,7 @@ export default function Home() {
         fontFamily: "sans-serif",
       }}
     >
-      <h1>Hello, World!</h1>
+      <h1>Bye bye</h1>
     </main>
   );
 }
